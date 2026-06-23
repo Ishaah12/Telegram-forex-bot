@@ -1,7 +1,8 @@
 import requests
 import time
+import os
 
-TOKEN = "PASTE_YOUR_TELEGRAM_BOT_TOKEN_HERE"
+TOKEN = os.getenv("TOKEN")
 URL = f"https://api.telegram.org/bot{TOKEN}"
 
 last_update_id = None
